@@ -17,6 +17,7 @@ pytz
 aiohttp
 cfonts          
 Flask-SocketIO
-eventlet
 dotenv
 gunicorn
+gevent
+gevent-websocket
